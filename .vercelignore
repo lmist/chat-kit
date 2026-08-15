@@ -1,0 +1,6 @@
+repos
+PLAN.md
+BUILD-PROMPT.md
+FEEDBACK.md
+*.test.ts
+vitest.config.ts
