@@ -1,0 +1,11 @@
+{
+  "name": "chat-kit",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Chat SDK web app using the published chat package and shadcn-chatbot-kit",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  }
+}
